@@ -10,8 +10,14 @@ export default function MoonshotsCarouselDrop() {
   // AUTO-GENERATED START: latestMoonshotVideoItems
   const videos = [
     {
+      id: "UtD5n3J_ZNU",
+      title: "Cybersecurity’s COVID Moment, Dario’s 90-Day Pause, & Models Too Powerful to Release | #318",
+      url: "https://www.youtube.com/watch?v=UtD5n3J_ZNU",
+      embedUrl: "https://www.youtube.com/embed/UtD5n3J_ZNU",
+    },
+    {
       id: "svdww-tW3Ys",
-      title: "Longevity Update: Age Reversal Timelines, GLP-1s vs. AI, and the First Human Trials | David Sinclair",
+      title: "Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair #317",
       url: "https://www.youtube.com/watch?v=svdww-tW3Ys",
       embedUrl: "https://www.youtube.com/embed/svdww-tW3Ys",
     },
@@ -32,12 +38,6 @@ export default function MoonshotsCarouselDrop() {
       title: "Trump Brings Back Jensen, OpenAI Pitches an AI Speed Limit, and AI Passes the Mirror Test | EP #315",
       url: "https://www.youtube.com/watch?v=CDN5X5z4gLw",
       embedUrl: "https://www.youtube.com/embed/CDN5X5z4gLw",
-    },
-    {
-      id: "_7FICfOHTV8",
-      title: "AI Market Shocks, Anthropic’s Stock Slide, Gemini Releases, and Elon’s $435M Bet | #314",
-      url: "https://www.youtube.com/watch?v=_7FICfOHTV8",
-      embedUrl: "https://www.youtube.com/embed/_7FICfOHTV8",
     },
   ]
   // AUTO-GENERATED END: latestMoonshotVideoItems
