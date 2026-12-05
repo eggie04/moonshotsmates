@@ -10,8 +10,14 @@ export default function MoonshotsCarouselDrop() {
   // AUTO-GENERATED START: latestMoonshotVideoItems
   const videos = [
     {
+      id: "dI43PgZ-e2g",
+      title: "AI vs. Encryption, Jensen's Congressional Trial, Warren Buffett Dies at 96 ft David Friedberg | #319",
+      url: "https://www.youtube.com/watch?v=dI43PgZ-e2g",
+      embedUrl: "https://www.youtube.com/embed/dI43PgZ-e2g",
+    },
+    {
       id: "UtD5n3J_ZNU",
-      title: "Cybersecurity’s COVID Moment, Dario’s 90-Day Pause, & Models Too Powerful to Release | #318",
+      title: "Cybersecurity Unsolved Threat, Dario’s 90-Day Pause, and Models Too Powerful to Ship | #318",
       url: "https://www.youtube.com/watch?v=UtD5n3J_ZNU",
       embedUrl: "https://www.youtube.com/embed/UtD5n3J_ZNU",
     },
@@ -32,12 +38,6 @@ export default function MoonshotsCarouselDrop() {
       title: "Neil deGrasse Tyson Judged 5 Visions of the Future. One Won $3.5M.",
       url: "https://www.youtube.com/watch?v=FX5PQjxdo9Q",
       embedUrl: "https://www.youtube.com/embed/FX5PQjxdo9Q",
-    },
-    {
-      id: "CDN5X5z4gLw",
-      title: "Trump Brings Back Jensen, OpenAI Pitches an AI Speed Limit, and AI Passes the Mirror Test | EP #315",
-      url: "https://www.youtube.com/watch?v=CDN5X5z4gLw",
-      embedUrl: "https://www.youtube.com/embed/CDN5X5z4gLw",
     },
   ]
   // AUTO-GENERATED END: latestMoonshotVideoItems
