@@ -10,8 +10,14 @@ export default function MoonshotsCarouselDrop() {
   // AUTO-GENERATED START: latestMoonshotVideoItems
   const videos = [
     {
+      id: "HhUt9ioO5QU",
+      title: "Tesla-SpaceX Deal Dies, OpenAI Stalls at $50B, & Dario: Pause AI Only If China Does | EP#320",
+      url: "https://www.youtube.com/watch?v=HhUt9ioO5QU",
+      embedUrl: "https://www.youtube.com/embed/HhUt9ioO5QU",
+    },
+    {
       id: "dI43PgZ-e2g",
-      title: "AI vs. Encryption, Jensen's Congressional Trial, Warren Buffett Dies at 96 ft David Friedberg | #319",
+      title: "The Post-Encryption Era, Bitcoin Falls to $50K, Bernie's Superintelligence Ban ft David Friedberg",
       url: "https://www.youtube.com/watch?v=dI43PgZ-e2g",
       embedUrl: "https://www.youtube.com/embed/dI43PgZ-e2g",
     },
@@ -32,12 +38,6 @@ export default function MoonshotsCarouselDrop() {
       title: "The 7% Alive for the Singularity, Curing All Disease & Bringing Back the Dead | Thanksgiving EP #316",
       url: "https://www.youtube.com/watch?v=xdcC1VjJ4jU",
       embedUrl: "https://www.youtube.com/embed/xdcC1VjJ4jU",
-    },
-    {
-      id: "FX5PQjxdo9Q",
-      title: "Neil deGrasse Tyson Judged 5 Visions of the Future. One Won $3.5M.",
-      url: "https://www.youtube.com/watch?v=FX5PQjxdo9Q",
-      embedUrl: "https://www.youtube.com/embed/FX5PQjxdo9Q",
     },
   ]
   // AUTO-GENERATED END: latestMoonshotVideoItems
