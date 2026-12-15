@@ -10,6 +10,12 @@ export default function MoonshotsCarouselDrop() {
   // AUTO-GENERATED START: latestMoonshotVideoItems
   const videos = [
     {
+      id: "zPQ_tOXu-bw",
+      title: "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
+      url: "https://www.youtube.com/watch?v=zPQ_tOXu-bw",
+      embedUrl: "https://www.youtube.com/embed/zPQ_tOXu-bw",
+    },
+    {
       id: "uOB3NkwkiCE",
       title: "Dario Is Person of the Year, Claude Spots Dwarf Planet in 5 Hours, 30M Queries per Shower | EP #321",
       url: "https://www.youtube.com/watch?v=uOB3NkwkiCE",
@@ -32,12 +38,6 @@ export default function MoonshotsCarouselDrop() {
       title: "Cybersecurity Unsolved Threat, Dario’s 90-Day Pause, and Models Too Powerful to Ship | #318",
       url: "https://www.youtube.com/watch?v=UtD5n3J_ZNU",
       embedUrl: "https://www.youtube.com/embed/UtD5n3J_ZNU",
-    },
-    {
-      id: "svdww-tW3Ys",
-      title: "Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair #317",
-      url: "https://www.youtube.com/watch?v=svdww-tW3Ys",
-      embedUrl: "https://www.youtube.com/embed/svdww-tW3Ys",
     },
   ]
   // AUTO-GENERATED END: latestMoonshotVideoItems
