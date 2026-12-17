@@ -10,6 +10,12 @@ export default function MoonshotsCarouselDrop() {
   // AUTO-GENERATED START: latestMoonshotVideoItems
   const videos = [
     {
+      id: "xm8Z-S9QX1c",
+      title: "2027 Predictions: AI Cracks Physics, Quantum Computing Is Cooked, and Bitcoin Hits $200K | EP #323",
+      url: "https://www.youtube.com/watch?v=xm8Z-S9QX1c",
+      embedUrl: "https://www.youtube.com/embed/xm8Z-S9QX1c",
+    },
+    {
       id: "zPQ_tOXu-bw",
       title: "OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | EP #322",
       url: "https://www.youtube.com/watch?v=zPQ_tOXu-bw",
@@ -32,12 +38,6 @@ export default function MoonshotsCarouselDrop() {
       title: "The Post-Encryption Era, Bitcoin Falls to $50K, Bernie's Superintelligence Ban ft David Friedberg",
       url: "https://www.youtube.com/watch?v=dI43PgZ-e2g",
       embedUrl: "https://www.youtube.com/embed/dI43PgZ-e2g",
-    },
-    {
-      id: "UtD5n3J_ZNU",
-      title: "Cybersecurity Unsolved Threat, Dario’s 90-Day Pause, and Models Too Powerful to Ship | #318",
-      url: "https://www.youtube.com/watch?v=UtD5n3J_ZNU",
-      embedUrl: "https://www.youtube.com/embed/UtD5n3J_ZNU",
     },
   ]
   // AUTO-GENERATED END: latestMoonshotVideoItems
